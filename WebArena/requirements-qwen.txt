@@ -1,0 +1,12 @@
+# Original BrowserGym WebArena stack; no other benchmark datasets or Google client.
+browsergym-core==0.14.1
+browsergym-experiments==0.14.1
+browsergym-webarena==0.14.1
+libwebarena==0.0.4
+langchain==0.3.26
+langchain-community==0.3.26
+langchain-anthropic==0.3.19
+openai>=2.26,<3
+anthropic>=0.64,<1
+transformers==4.57.6
+numpy>=2,<3

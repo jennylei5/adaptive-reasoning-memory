@@ -1,0 +1,3 @@
+# BrowserGym 0.14.1 pins Playwright 1.44, whose original greenlet 3.0.3 has no
+# Python 3.13 support. Keep Playwright/Chromium fixed; update this coroutine runtime.
+greenlet==3.2.4

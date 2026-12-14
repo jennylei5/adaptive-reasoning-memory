@@ -1,0 +1,592 @@
+site,method,ordinal,task_id,success,reward_source,steps
+Admin,No Memory,1,0,False,original_benchmark_summary,5
+Admin,No Memory,2,1,False,original_benchmark_summary,7
+Admin,No Memory,3,2,False,original_benchmark_summary,9
+Admin,No Memory,4,3,False,original_benchmark_summary,4
+Admin,No Memory,5,4,True,original_benchmark_summary,4
+Admin,No Memory,6,5,False,original_benchmark_summary,5
+Admin,No Memory,7,6,False,original_benchmark_summary,1
+Admin,No Memory,8,11,True,original_benchmark_summary,4
+Admin,No Memory,9,12,True,original_benchmark_summary,4
+Admin,No Memory,10,13,True,original_benchmark_summary,4
+Admin,No Memory,11,14,False,original_benchmark_summary,4
+Admin,No Memory,12,15,True,original_benchmark_summary,4
+Admin,No Memory,13,41,False,original_benchmark_summary,1
+Admin,No Memory,14,42,True,original_benchmark_summary,1
+Admin,No Memory,15,43,True,original_benchmark_summary,1
+Admin,No Memory,16,62,False,original_benchmark_summary,9
+Admin,No Memory,17,63,False,original_benchmark_summary,6
+Admin,No Memory,18,64,False,original_benchmark_summary,30
+Admin,No Memory,19,65,True,original_benchmark_summary,7
+Admin,No Memory,20,77,True,original_benchmark_summary,3
+Admin,No Memory,21,78,True,original_benchmark_summary,4
+Admin,No Memory,22,79,True,original_benchmark_summary,5
+Admin,No Memory,23,94,True,original_benchmark_summary,4
+Admin,No Memory,24,95,True,original_benchmark_summary,4
+Admin,No Memory,25,107,True,original_benchmark_summary,4
+Admin,No Memory,26,108,False,original_benchmark_summary,4
+Admin,No Memory,27,109,True,original_benchmark_summary,4
+Admin,No Memory,28,110,False,original_benchmark_summary,4
+Admin,No Memory,29,111,True,original_benchmark_summary,4
+Admin,No Memory,30,112,False,original_benchmark_summary,14
+Admin,No Memory,31,113,False,original_benchmark_summary,4
+Admin,No Memory,32,114,True,original_benchmark_summary,7
+Admin,No Memory,33,115,False,original_benchmark_summary,14
+Admin,No Memory,34,116,True,original_benchmark_summary,7
+Admin,No Memory,35,119,True,original_benchmark_summary,6
+Admin,No Memory,36,120,True,original_benchmark_summary,4
+Admin,No Memory,37,121,True,original_benchmark_summary,9
+Admin,No Memory,38,122,True,original_benchmark_summary,7
+Admin,No Memory,39,123,False,original_benchmark_summary,6
+Admin,No Memory,40,127,False,original_benchmark_summary,1
+Admin,No Memory,41,128,True,original_benchmark_summary,1
+Admin,No Memory,42,129,True,original_benchmark_summary,1
+Admin,No Memory,43,130,True,original_benchmark_summary,1
+Admin,No Memory,44,131,False,original_benchmark_summary,30
+Admin,No Memory,45,157,True,original_benchmark_summary,2
+Admin,No Memory,46,183,True,original_benchmark_summary,14
+Admin,No Memory,47,184,False,original_benchmark_summary,5
+Admin,No Memory,48,185,False,original_benchmark_summary,5
+Admin,No Memory,49,186,False,original_benchmark_summary,6
+Admin,No Memory,50,187,True,original_benchmark_summary,5
+Admin,No Memory,51,193,True,original_benchmark_summary,7
+Admin,No Memory,52,194,True,original_benchmark_summary,3
+Admin,No Memory,53,195,True,original_benchmark_summary,6
+Admin,No Memory,54,196,True,original_benchmark_summary,9
+Admin,No Memory,55,197,False,original_benchmark_summary,3
+Admin,No Memory,56,198,False,original_benchmark_summary,6
+Admin,No Memory,57,199,True,original_benchmark_summary,4
+Admin,No Memory,58,200,False,original_benchmark_summary,6
+Admin,No Memory,59,201,False,original_benchmark_summary,24
+Admin,No Memory,60,202,True,original_benchmark_summary,7
+Admin,No Memory,61,203,True,original_benchmark_summary,4
+Admin,No Memory,62,204,False,original_benchmark_summary,6
+Admin,No Memory,63,208,True,original_benchmark_summary,3
+Admin,No Memory,64,209,True,original_benchmark_summary,5
+Admin,No Memory,65,210,True,original_benchmark_summary,4
+Admin,No Memory,66,211,True,original_benchmark_summary,3
+Admin,No Memory,67,212,True,original_benchmark_summary,3
+Admin,No Memory,68,213,True,original_benchmark_summary,12
+Admin,No Memory,69,214,False,original_benchmark_summary,30
+Admin,No Memory,70,215,True,original_benchmark_summary,7
+Admin,No Memory,71,216,True,original_benchmark_summary,5
+Admin,No Memory,72,217,False,original_benchmark_summary,3
+Admin,No Memory,73,243,False,original_benchmark_summary,30
+Admin,No Memory,74,244,False,original_benchmark_summary,9
+Admin,No Memory,75,245,False,original_benchmark_summary,25
+Admin,No Memory,76,246,False,original_benchmark_summary,5
+Admin,No Memory,77,247,False,original_benchmark_summary,30
+Admin,No Memory,78,288,False,original_benchmark_summary,7
+Admin,No Memory,79,289,True,original_benchmark_summary,12
+Admin,No Memory,80,290,True,original_benchmark_summary,12
+Admin,No Memory,81,291,False,original_benchmark_summary,4
+Admin,No Memory,82,292,True,original_benchmark_summary,4
+Admin,No Memory,83,344,True,original_benchmark_summary,3
+Admin,No Memory,84,345,False,original_benchmark_summary,6
+Admin,No Memory,85,346,True,original_benchmark_summary,10
+Admin,No Memory,86,347,True,original_benchmark_summary,3
+Admin,No Memory,87,348,True,original_benchmark_summary,4
+Admin,No Memory,88,374,True,original_benchmark_summary,7
+Admin,No Memory,89,375,False,original_benchmark_summary,10
+Admin,No Memory,90,423,True,original_benchmark_summary,12
+Admin,No Memory,91,453,True,original_benchmark_summary,7
+Admin,ReasoningBank,1,0,False,original_benchmark_summary,1
+Admin,ReasoningBank,2,1,False,original_benchmark_summary,5
+Admin,ReasoningBank,3,2,False,original_benchmark_summary,5
+Admin,ReasoningBank,4,3,True,original_benchmark_summary,7
+Admin,ReasoningBank,5,4,True,original_benchmark_summary,5
+Admin,ReasoningBank,6,5,False,original_benchmark_summary,6
+Admin,ReasoningBank,7,6,False,original_benchmark_summary,7
+Admin,ReasoningBank,8,11,False,original_benchmark_summary,21
+Admin,ReasoningBank,9,12,True,original_benchmark_summary,4
+Admin,ReasoningBank,10,13,True,original_benchmark_summary,4
+Admin,ReasoningBank,11,14,True,original_benchmark_summary,4
+Admin,ReasoningBank,12,15,True,original_benchmark_summary,5
+Admin,ReasoningBank,13,41,False,original_benchmark_summary,1
+Admin,ReasoningBank,14,42,True,original_benchmark_summary,1
+Admin,ReasoningBank,15,43,True,original_benchmark_summary,1
+Admin,ReasoningBank,16,62,False,original_benchmark_summary,30
+Admin,ReasoningBank,17,63,False,original_benchmark_summary,30
+Admin,ReasoningBank,18,64,False,original_benchmark_summary,27
+Admin,ReasoningBank,19,65,False,original_benchmark_summary,9
+Admin,ReasoningBank,20,77,True,original_benchmark_summary,3
+Admin,ReasoningBank,21,78,True,original_benchmark_summary,5
+Admin,ReasoningBank,22,79,True,original_benchmark_summary,4
+Admin,ReasoningBank,23,94,True,original_benchmark_summary,4
+Admin,ReasoningBank,24,95,True,original_benchmark_summary,3
+Admin,ReasoningBank,25,107,True,original_benchmark_summary,4
+Admin,ReasoningBank,26,108,False,original_benchmark_summary,4
+Admin,ReasoningBank,27,109,False,original_benchmark_summary,4
+Admin,ReasoningBank,28,110,False,original_benchmark_summary,4
+Admin,ReasoningBank,29,111,False,original_benchmark_summary,5
+Admin,ReasoningBank,30,112,False,original_benchmark_summary,17
+Admin,ReasoningBank,31,113,False,original_benchmark_summary,5
+Admin,ReasoningBank,32,114,False,original_benchmark_summary,3
+Admin,ReasoningBank,33,115,False,original_benchmark_summary,7
+Admin,ReasoningBank,34,116,True,original_benchmark_summary,13
+Admin,ReasoningBank,35,119,True,original_benchmark_summary,6
+Admin,ReasoningBank,36,120,True,original_benchmark_summary,6
+Admin,ReasoningBank,37,121,True,original_benchmark_summary,5
+Admin,ReasoningBank,38,122,True,original_benchmark_summary,7
+Admin,ReasoningBank,39,123,True,original_benchmark_summary,9
+Admin,ReasoningBank,40,127,False,original_benchmark_summary,1
+Admin,ReasoningBank,41,128,True,original_benchmark_summary,1
+Admin,ReasoningBank,42,129,True,original_benchmark_summary,1
+Admin,ReasoningBank,43,130,True,original_benchmark_summary,1
+Admin,ReasoningBank,44,131,True,original_benchmark_summary,30
+Admin,ReasoningBank,45,157,True,original_benchmark_summary,2
+Admin,ReasoningBank,46,183,True,original_benchmark_summary,8
+Admin,ReasoningBank,47,184,False,original_benchmark_summary,6
+Admin,ReasoningBank,48,185,True,original_benchmark_summary,17
+Admin,ReasoningBank,49,186,False,original_benchmark_summary,5
+Admin,ReasoningBank,50,187,True,original_benchmark_summary,9
+Admin,ReasoningBank,51,193,False,original_benchmark_summary,1
+Admin,ReasoningBank,52,194,False,original_benchmark_summary,1
+Admin,ReasoningBank,53,195,True,original_benchmark_summary,6
+Admin,ReasoningBank,54,196,True,original_benchmark_summary,29
+Admin,ReasoningBank,55,197,False,original_benchmark_summary,3
+Admin,ReasoningBank,56,198,False,original_benchmark_summary,6
+Admin,ReasoningBank,57,199,True,original_benchmark_summary,7
+Admin,ReasoningBank,58,200,False,original_benchmark_summary,8
+Admin,ReasoningBank,59,201,False,original_benchmark_summary,30
+Admin,ReasoningBank,60,202,True,original_benchmark_summary,5
+Admin,ReasoningBank,61,203,True,original_benchmark_summary,6
+Admin,ReasoningBank,62,204,False,original_benchmark_summary,7
+Admin,ReasoningBank,63,208,True,original_benchmark_summary,3
+Admin,ReasoningBank,64,209,True,original_benchmark_summary,4
+Admin,ReasoningBank,65,210,True,original_benchmark_summary,6
+Admin,ReasoningBank,66,211,True,original_benchmark_summary,7
+Admin,ReasoningBank,67,212,False,original_benchmark_summary,6
+Admin,ReasoningBank,68,213,True,original_benchmark_summary,8
+Admin,ReasoningBank,69,214,False,original_benchmark_summary,10
+Admin,ReasoningBank,70,215,True,original_benchmark_summary,9
+Admin,ReasoningBank,71,216,True,original_benchmark_summary,4
+Admin,ReasoningBank,72,217,False,original_benchmark_summary,4
+Admin,ReasoningBank,73,243,False,original_benchmark_summary,30
+Admin,ReasoningBank,74,244,False,original_benchmark_summary,7
+Admin,ReasoningBank,75,245,False,original_benchmark_summary,9
+Admin,ReasoningBank,76,246,False,original_benchmark_summary,9
+Admin,ReasoningBank,77,247,False,original_benchmark_summary,6
+Admin,ReasoningBank,78,288,False,original_benchmark_summary,6
+Admin,ReasoningBank,79,289,True,original_benchmark_summary,7
+Admin,ReasoningBank,80,290,True,original_benchmark_summary,13
+Admin,ReasoningBank,81,291,False,original_benchmark_summary,5
+Admin,ReasoningBank,82,292,False,original_benchmark_summary,4
+Admin,ReasoningBank,83,344,True,original_benchmark_summary,3
+Admin,ReasoningBank,84,345,True,original_benchmark_summary,11
+Admin,ReasoningBank,85,346,True,original_benchmark_summary,4
+Admin,ReasoningBank,86,347,True,original_benchmark_summary,3
+Admin,ReasoningBank,87,348,True,original_benchmark_summary,15
+Admin,ReasoningBank,88,374,True,original_benchmark_summary,22
+Admin,ReasoningBank,89,375,False,original_benchmark_summary,30
+Admin,ReasoningBank,90,423,False,original_benchmark_summary,12
+Admin,ReasoningBank,91,453,True,original_benchmark_summary,6
+Admin,Adaptive V1,1,0,False,original_benchmark_summary,5
+Admin,Adaptive V1,2,1,False,original_benchmark_summary,4
+Admin,Adaptive V1,3,2,False,original_benchmark_summary,5
+Admin,Adaptive V1,4,3,False,original_benchmark_summary,5
+Admin,Adaptive V1,5,4,True,original_benchmark_summary,4
+Admin,Adaptive V1,6,5,False,original_benchmark_summary,4
+Admin,Adaptive V1,7,6,False,original_benchmark_summary,1
+Admin,Adaptive V1,8,11,True,original_benchmark_summary,5
+Admin,Adaptive V1,9,12,True,original_benchmark_summary,5
+Admin,Adaptive V1,10,13,True,original_benchmark_summary,4
+Admin,Adaptive V1,11,14,True,original_benchmark_summary,4
+Admin,Adaptive V1,12,15,True,original_benchmark_summary,4
+Admin,Adaptive V1,13,41,False,original_benchmark_summary,1
+Admin,Adaptive V1,14,42,True,original_benchmark_summary,1
+Admin,Adaptive V1,15,43,True,original_benchmark_summary,1
+Admin,Adaptive V1,16,62,True,original_benchmark_summary,8
+Admin,Adaptive V1,17,63,False,original_benchmark_summary,6
+Admin,Adaptive V1,18,64,False,original_benchmark_summary,22
+Admin,Adaptive V1,19,65,True,original_benchmark_summary,7
+Admin,Adaptive V1,20,77,True,original_benchmark_summary,3
+Admin,Adaptive V1,21,78,True,original_benchmark_summary,5
+Admin,Adaptive V1,22,79,True,original_benchmark_summary,4
+Admin,Adaptive V1,23,94,True,original_benchmark_summary,3
+Admin,Adaptive V1,24,95,True,original_benchmark_summary,3
+Admin,Adaptive V1,25,107,True,original_benchmark_summary,5
+Admin,Adaptive V1,26,108,False,original_benchmark_summary,4
+Admin,Adaptive V1,27,109,True,original_benchmark_summary,5
+Admin,Adaptive V1,28,110,False,original_benchmark_summary,4
+Admin,Adaptive V1,29,111,False,original_benchmark_summary,4
+Admin,Adaptive V1,30,112,False,original_benchmark_summary,7
+Admin,Adaptive V1,31,113,False,original_benchmark_summary,7
+Admin,Adaptive V1,32,114,True,original_benchmark_summary,4
+Admin,Adaptive V1,33,115,False,original_benchmark_summary,4
+Admin,Adaptive V1,34,116,True,original_benchmark_summary,8
+Admin,Adaptive V1,35,119,False,original_benchmark_summary,6
+Admin,Adaptive V1,36,120,True,original_benchmark_summary,12
+Admin,Adaptive V1,37,121,True,original_benchmark_summary,9
+Admin,Adaptive V1,38,122,True,original_benchmark_summary,7
+Admin,Adaptive V1,39,123,True,original_benchmark_summary,5
+Admin,Adaptive V1,40,127,False,original_benchmark_summary,1
+Admin,Adaptive V1,41,128,True,original_benchmark_summary,1
+Admin,Adaptive V1,42,129,True,original_benchmark_summary,1
+Admin,Adaptive V1,43,130,True,original_benchmark_summary,1
+Admin,Adaptive V1,44,131,False,original_benchmark_summary,30
+Admin,Adaptive V1,45,157,True,original_benchmark_summary,2
+Admin,Adaptive V1,46,183,True,original_benchmark_summary,24
+Admin,Adaptive V1,47,184,False,original_benchmark_summary,5
+Admin,Adaptive V1,48,185,True,original_benchmark_summary,15
+Admin,Adaptive V1,49,186,False,original_benchmark_summary,5
+Admin,Adaptive V1,50,187,True,original_benchmark_summary,6
+Admin,Adaptive V1,51,193,True,original_benchmark_summary,5
+Admin,Adaptive V1,52,194,True,original_benchmark_summary,3
+Admin,Adaptive V1,53,195,True,original_benchmark_summary,6
+Admin,Adaptive V1,54,196,True,original_benchmark_summary,9
+Admin,Adaptive V1,55,197,True,original_benchmark_summary,4
+Admin,Adaptive V1,56,198,False,original_benchmark_summary,3
+Admin,Adaptive V1,57,199,True,original_benchmark_summary,3
+Admin,Adaptive V1,58,200,False,original_benchmark_summary,4
+Admin,Adaptive V1,59,201,True,original_benchmark_summary,8
+Admin,Adaptive V1,60,202,False,original_benchmark_summary,3
+Admin,Adaptive V1,61,203,True,original_benchmark_summary,6
+Admin,Adaptive V1,62,204,False,original_benchmark_summary,6
+Admin,Adaptive V1,63,208,True,original_benchmark_summary,3
+Admin,Adaptive V1,64,209,True,original_benchmark_summary,3
+Admin,Adaptive V1,65,210,True,original_benchmark_summary,3
+Admin,Adaptive V1,66,211,True,original_benchmark_summary,3
+Admin,Adaptive V1,67,212,True,original_benchmark_summary,3
+Admin,Adaptive V1,68,213,True,original_benchmark_summary,11
+Admin,Adaptive V1,69,214,False,original_benchmark_summary,13
+Admin,Adaptive V1,70,215,True,original_benchmark_summary,6
+Admin,Adaptive V1,71,216,True,original_benchmark_summary,9
+Admin,Adaptive V1,72,217,False,original_benchmark_summary,6
+Admin,Adaptive V1,73,243,False,original_benchmark_summary,30
+Admin,Adaptive V1,74,244,False,original_benchmark_summary,8
+Admin,Adaptive V1,75,245,False,original_benchmark_summary,4
+Admin,Adaptive V1,76,246,False,original_benchmark_summary,6
+Admin,Adaptive V1,77,247,False,original_benchmark_summary,23
+Admin,Adaptive V1,78,288,False,original_benchmark_summary,5
+Admin,Adaptive V1,79,289,True,original_benchmark_summary,4
+Admin,Adaptive V1,80,290,True,original_benchmark_summary,5
+Admin,Adaptive V1,81,291,False,original_benchmark_summary,5
+Admin,Adaptive V1,82,292,False,original_benchmark_summary,30
+Admin,Adaptive V1,83,344,True,original_benchmark_summary,3
+Admin,Adaptive V1,84,345,True,original_benchmark_summary,9
+Admin,Adaptive V1,85,346,True,original_benchmark_summary,5
+Admin,Adaptive V1,86,347,True,original_benchmark_summary,3
+Admin,Adaptive V1,87,348,True,original_benchmark_summary,4
+Admin,Adaptive V1,88,374,False,original_benchmark_summary,30
+Admin,Adaptive V1,89,375,False,original_benchmark_summary,14
+Admin,Adaptive V1,90,423,False,original_benchmark_summary,11
+Admin,Adaptive V1,91,453,True,original_benchmark_summary,9
+Reddit,No Memory,1,27,True,original_benchmark_summary,7
+Reddit,No Memory,2,28,True,original_benchmark_summary,11
+Reddit,No Memory,3,29,True,original_benchmark_summary,8
+Reddit,No Memory,4,30,True,original_benchmark_summary,7
+Reddit,No Memory,5,31,False,original_benchmark_summary,27
+Reddit,No Memory,6,66,False,original_benchmark_summary,3
+Reddit,No Memory,7,67,True,original_benchmark_summary,5
+Reddit,No Memory,8,68,False,original_benchmark_summary,3
+Reddit,No Memory,9,69,True,original_benchmark_summary,3
+Reddit,No Memory,10,399,True,original_benchmark_summary,4
+Reddit,No Memory,11,400,True,original_benchmark_summary,4
+Reddit,No Memory,12,401,True,original_benchmark_summary,4
+Reddit,No Memory,13,402,True,original_benchmark_summary,4
+Reddit,No Memory,14,403,True,original_benchmark_summary,4
+Reddit,No Memory,15,404,True,original_benchmark_summary,5
+Reddit,No Memory,16,405,True,original_benchmark_summary,6
+Reddit,No Memory,17,406,False,original_benchmark_summary,12
+Reddit,No Memory,18,407,False,original_benchmark_summary,7
+Reddit,No Memory,19,408,False,original_benchmark_summary,6
+Reddit,No Memory,20,409,True,original_benchmark_summary,2
+Reddit,No Memory,21,410,True,original_benchmark_summary,2
+Reddit,No Memory,22,580,True,original_benchmark_summary,4
+Reddit,No Memory,23,581,True,original_benchmark_summary,4
+Reddit,No Memory,24,582,True,original_benchmark_summary,4
+Reddit,No Memory,25,583,False,original_benchmark_summary,8
+Reddit,No Memory,26,584,False,original_benchmark_summary,7
+Reddit,No Memory,27,595,False,original_benchmark_summary,30
+Reddit,No Memory,28,596,False,original_benchmark_summary,4
+Reddit,No Memory,29,597,True,original_benchmark_summary,5
+Reddit,No Memory,30,598,True,original_benchmark_summary,5
+Reddit,No Memory,31,599,True,original_benchmark_summary,5
+Reddit,No Memory,32,600,True,original_benchmark_summary,3
+Reddit,No Memory,33,601,True,original_benchmark_summary,5
+Reddit,No Memory,34,602,True,original_benchmark_summary,4
+Reddit,No Memory,35,603,False,original_benchmark_summary,5
+Reddit,No Memory,36,604,False,original_benchmark_summary,7
+Reddit,No Memory,37,605,True,original_benchmark_summary,1
+Reddit,No Memory,38,606,True,original_benchmark_summary,3
+Reddit,No Memory,39,607,False,original_benchmark_summary,30
+Reddit,No Memory,40,608,False,original_benchmark_summary,14
+Reddit,No Memory,41,609,False,original_benchmark_summary,4
+Reddit,No Memory,42,610,False,original_benchmark_summary,6
+Reddit,No Memory,43,611,False,original_benchmark_summary,9
+Reddit,No Memory,44,612,False,original_benchmark_summary,30
+Reddit,No Memory,45,613,False,original_benchmark_summary,7
+Reddit,No Memory,46,614,False,original_benchmark_summary,11
+Reddit,No Memory,47,615,False,original_benchmark_summary,30
+Reddit,No Memory,48,616,False,original_benchmark_summary,30
+Reddit,No Memory,49,617,False,original_benchmark_summary,30
+Reddit,No Memory,50,618,False,original_benchmark_summary,30
+Reddit,No Memory,51,619,False,original_benchmark_summary,4
+Reddit,No Memory,52,620,True,original_benchmark_summary,5
+Reddit,No Memory,53,621,True,original_benchmark_summary,4
+Reddit,No Memory,54,622,True,original_benchmark_summary,4
+Reddit,No Memory,55,623,False,original_benchmark_summary,11
+Reddit,No Memory,56,624,False,original_benchmark_summary,9
+Reddit,No Memory,57,625,False,original_benchmark_summary,7
+Reddit,No Memory,58,626,False,original_benchmark_summary,7
+Reddit,No Memory,59,627,True,original_benchmark_summary,4
+Reddit,No Memory,60,628,True,original_benchmark_summary,4
+Reddit,No Memory,61,629,True,original_benchmark_summary,3
+Reddit,No Memory,62,630,False,original_benchmark_summary,6
+Reddit,No Memory,63,631,False,original_benchmark_summary,9
+Reddit,No Memory,64,632,False,original_benchmark_summary,11
+Reddit,No Memory,65,633,False,original_benchmark_summary,15
+Reddit,No Memory,66,634,False,original_benchmark_summary,9
+Reddit,No Memory,67,635,False,original_benchmark_summary,14
+Reddit,No Memory,68,636,True,original_benchmark_summary,4
+Reddit,No Memory,69,637,True,original_benchmark_summary,5
+Reddit,No Memory,70,638,False,original_benchmark_summary,4
+Reddit,No Memory,71,639,False,original_benchmark_summary,8
+Reddit,No Memory,72,640,False,original_benchmark_summary,5
+Reddit,No Memory,73,641,False,original_benchmark_summary,7
+Reddit,No Memory,74,642,False,original_benchmark_summary,12
+Reddit,No Memory,75,643,False,original_benchmark_summary,6
+Reddit,No Memory,76,644,False,original_benchmark_summary,8
+Reddit,No Memory,77,645,False,original_benchmark_summary,6
+Reddit,No Memory,78,646,False,original_benchmark_summary,6
+Reddit,No Memory,79,647,False,original_benchmark_summary,5
+Reddit,No Memory,80,648,False,original_benchmark_summary,7
+Reddit,No Memory,81,649,False,original_benchmark_summary,5
+Reddit,No Memory,82,650,True,original_benchmark_summary,1
+Reddit,No Memory,83,651,True,original_benchmark_summary,1
+Reddit,No Memory,84,652,True,original_benchmark_summary,1
+Reddit,No Memory,85,714,False,original_benchmark_summary,5
+Reddit,No Memory,86,715,False,original_benchmark_summary,30
+Reddit,No Memory,87,716,True,original_benchmark_summary,7
+Reddit,No Memory,88,717,True,original_benchmark_summary,7
+Reddit,No Memory,89,718,False,original_benchmark_summary,4
+Reddit,No Memory,90,719,True,original_benchmark_summary,7
+Reddit,No Memory,91,720,True,original_benchmark_summary,11
+Reddit,No Memory,92,721,False,original_benchmark_summary,6
+Reddit,No Memory,93,722,False,original_benchmark_summary,18
+Reddit,No Memory,94,723,False,original_benchmark_summary,30
+Reddit,No Memory,95,724,False,original_benchmark_summary,2
+Reddit,No Memory,96,725,False,original_benchmark_summary,13
+Reddit,No Memory,97,726,True,original_benchmark_summary,8
+Reddit,No Memory,98,727,False,original_benchmark_summary,13
+Reddit,No Memory,99,728,True,original_benchmark_summary,18
+Reddit,No Memory,100,729,False,original_benchmark_summary,8
+Reddit,No Memory,101,730,False,original_benchmark_summary,21
+Reddit,No Memory,102,731,True,original_benchmark_summary,2
+Reddit,No Memory,103,732,True,original_benchmark_summary,4
+Reddit,No Memory,104,733,True,original_benchmark_summary,4
+Reddit,No Memory,105,734,True,original_benchmark_summary,4
+Reddit,No Memory,106,735,False,original_benchmark_summary,13
+Reddit,ReasoningBank,1,27,True,original_benchmark_summary,6
+Reddit,ReasoningBank,2,28,True,original_benchmark_summary,13
+Reddit,ReasoningBank,3,29,True,original_benchmark_summary,11
+Reddit,ReasoningBank,4,30,True,original_benchmark_summary,11
+Reddit,ReasoningBank,5,31,True,original_benchmark_summary,9
+Reddit,ReasoningBank,6,66,False,original_benchmark_summary,4
+Reddit,ReasoningBank,7,67,False,original_benchmark_summary,5
+Reddit,ReasoningBank,8,68,False,original_benchmark_summary,3
+Reddit,ReasoningBank,9,69,True,original_benchmark_summary,4
+Reddit,ReasoningBank,10,399,True,original_benchmark_summary,4
+Reddit,ReasoningBank,11,400,True,original_benchmark_summary,4
+Reddit,ReasoningBank,12,401,True,original_benchmark_summary,5
+Reddit,ReasoningBank,13,402,True,original_benchmark_summary,4
+Reddit,ReasoningBank,14,403,True,original_benchmark_summary,6
+Reddit,ReasoningBank,15,404,True,original_benchmark_summary,5
+Reddit,ReasoningBank,16,405,True,original_benchmark_summary,6
+Reddit,ReasoningBank,17,406,True,original_benchmark_summary,20
+Reddit,ReasoningBank,18,407,False,original_benchmark_summary,7
+Reddit,ReasoningBank,19,408,False,original_benchmark_summary,11
+Reddit,ReasoningBank,20,409,False,original_benchmark_summary,3
+Reddit,ReasoningBank,21,410,True,original_benchmark_summary,2
+Reddit,ReasoningBank,22,580,True,original_benchmark_summary,7
+Reddit,ReasoningBank,23,581,True,original_benchmark_summary,4
+Reddit,ReasoningBank,24,582,True,original_benchmark_summary,4
+Reddit,ReasoningBank,25,583,True,original_benchmark_summary,4
+Reddit,ReasoningBank,26,584,False,original_benchmark_summary,6
+Reddit,ReasoningBank,27,595,False,original_benchmark_summary,30
+Reddit,ReasoningBank,28,596,True,original_benchmark_summary,2
+Reddit,ReasoningBank,29,597,True,original_benchmark_summary,4
+Reddit,ReasoningBank,30,598,False,original_benchmark_summary,30
+Reddit,ReasoningBank,31,599,True,original_benchmark_summary,6
+Reddit,ReasoningBank,32,600,True,original_benchmark_summary,3
+Reddit,ReasoningBank,33,601,True,original_benchmark_summary,5
+Reddit,ReasoningBank,34,602,True,original_benchmark_summary,5
+Reddit,ReasoningBank,35,603,False,original_benchmark_summary,7
+Reddit,ReasoningBank,36,604,False,original_benchmark_summary,6
+Reddit,ReasoningBank,37,605,True,original_benchmark_summary,1
+Reddit,ReasoningBank,38,606,False,original_benchmark_summary,6
+Reddit,ReasoningBank,39,607,True,original_benchmark_summary,3
+Reddit,ReasoningBank,40,608,False,original_benchmark_summary,7
+Reddit,ReasoningBank,41,609,False,original_benchmark_summary,4
+Reddit,ReasoningBank,42,610,True,original_benchmark_summary,3
+Reddit,ReasoningBank,43,611,False,original_benchmark_summary,5
+Reddit,ReasoningBank,44,612,True,original_benchmark_summary,3
+Reddit,ReasoningBank,45,613,False,original_benchmark_summary,4
+Reddit,ReasoningBank,46,614,True,original_benchmark_summary,5
+Reddit,ReasoningBank,47,615,False,original_benchmark_summary,30
+Reddit,ReasoningBank,48,616,False,original_benchmark_summary,30
+Reddit,ReasoningBank,49,617,False,original_benchmark_summary,30
+Reddit,ReasoningBank,50,618,False,original_benchmark_summary,30
+Reddit,ReasoningBank,51,619,False,original_benchmark_summary,30
+Reddit,ReasoningBank,52,620,True,original_benchmark_summary,4
+Reddit,ReasoningBank,53,621,True,original_benchmark_summary,8
+Reddit,ReasoningBank,54,622,True,original_benchmark_summary,5
+Reddit,ReasoningBank,55,623,False,original_benchmark_summary,8
+Reddit,ReasoningBank,56,624,True,original_benchmark_summary,5
+Reddit,ReasoningBank,57,625,False,original_benchmark_summary,30
+Reddit,ReasoningBank,58,626,False,original_benchmark_summary,15
+Reddit,ReasoningBank,59,627,False,original_benchmark_summary,6
+Reddit,ReasoningBank,60,628,False,original_benchmark_summary,10
+Reddit,ReasoningBank,61,629,False,original_benchmark_summary,19
+Reddit,ReasoningBank,62,630,False,original_benchmark_summary,9
+Reddit,ReasoningBank,63,631,True,original_benchmark_summary,19
+Reddit,ReasoningBank,64,632,True,original_benchmark_summary,9
+Reddit,ReasoningBank,65,633,True,original_benchmark_summary,8
+Reddit,ReasoningBank,66,634,False,original_benchmark_summary,18
+Reddit,ReasoningBank,67,635,False,original_benchmark_summary,6
+Reddit,ReasoningBank,68,636,False,original_benchmark_summary,10
+Reddit,ReasoningBank,69,637,True,original_benchmark_summary,16
+Reddit,ReasoningBank,70,638,False,original_benchmark_summary,5
+Reddit,ReasoningBank,71,639,True,original_benchmark_summary,5
+Reddit,ReasoningBank,72,640,False,original_benchmark_summary,6
+Reddit,ReasoningBank,73,641,False,original_benchmark_summary,5
+Reddit,ReasoningBank,74,642,False,original_benchmark_summary,6
+Reddit,ReasoningBank,75,643,False,original_benchmark_summary,5
+Reddit,ReasoningBank,76,644,False,original_benchmark_summary,29
+Reddit,ReasoningBank,77,645,False,original_benchmark_summary,6
+Reddit,ReasoningBank,78,646,False,original_benchmark_summary,5
+Reddit,ReasoningBank,79,647,False,original_benchmark_summary,5
+Reddit,ReasoningBank,80,648,True,original_benchmark_summary,4
+Reddit,ReasoningBank,81,649,True,original_benchmark_summary,5
+Reddit,ReasoningBank,82,650,True,original_benchmark_summary,1
+Reddit,ReasoningBank,83,651,True,original_benchmark_summary,1
+Reddit,ReasoningBank,84,652,True,original_benchmark_summary,1
+Reddit,ReasoningBank,85,714,True,original_benchmark_summary,8
+Reddit,ReasoningBank,86,715,False,original_benchmark_summary,8
+Reddit,ReasoningBank,87,716,True,original_benchmark_summary,6
+Reddit,ReasoningBank,88,717,True,original_benchmark_summary,9
+Reddit,ReasoningBank,89,718,True,original_benchmark_summary,7
+Reddit,ReasoningBank,90,719,True,original_benchmark_summary,7
+Reddit,ReasoningBank,91,720,False,original_benchmark_summary,4
+Reddit,ReasoningBank,92,721,True,original_benchmark_summary,19
+Reddit,ReasoningBank,93,722,False,original_benchmark_summary,25
+Reddit,ReasoningBank,94,723,True,original_benchmark_summary,4
+Reddit,ReasoningBank,95,724,False,original_benchmark_summary,30
+Reddit,ReasoningBank,96,725,False,original_benchmark_summary,4
+Reddit,ReasoningBank,97,726,True,original_benchmark_summary,8
+Reddit,ReasoningBank,98,727,False,original_benchmark_summary,2
+Reddit,ReasoningBank,99,728,False,original_benchmark_summary,2
+Reddit,ReasoningBank,100,729,False,original_benchmark_summary,4
+Reddit,ReasoningBank,101,730,False,original_benchmark_summary,30
+Reddit,ReasoningBank,102,731,True,original_benchmark_summary,2
+Reddit,ReasoningBank,103,732,True,original_benchmark_summary,4
+Reddit,ReasoningBank,104,733,True,original_benchmark_summary,4
+Reddit,ReasoningBank,105,734,True,original_benchmark_summary,4
+Reddit,ReasoningBank,106,735,False,original_benchmark_summary,4
+Reddit,Adaptive V1,1,27,True,original_benchmark_summary,7
+Reddit,Adaptive V1,2,28,False,original_benchmark_summary,9
+Reddit,Adaptive V1,3,29,True,original_benchmark_summary,8
+Reddit,Adaptive V1,4,30,True,original_benchmark_summary,7
+Reddit,Adaptive V1,5,31,False,original_benchmark_summary,30
+Reddit,Adaptive V1,6,66,False,original_benchmark_summary,3
+Reddit,Adaptive V1,7,67,True,original_benchmark_summary,3
+Reddit,Adaptive V1,8,68,False,original_benchmark_summary,3
+Reddit,Adaptive V1,9,69,True,original_benchmark_summary,3
+Reddit,Adaptive V1,10,399,True,original_benchmark_summary,4
+Reddit,Adaptive V1,11,400,True,original_benchmark_summary,4
+Reddit,Adaptive V1,12,401,True,original_benchmark_summary,4
+Reddit,Adaptive V1,13,402,True,original_benchmark_summary,4
+Reddit,Adaptive V1,14,403,True,original_benchmark_summary,4
+Reddit,Adaptive V1,15,404,True,original_benchmark_summary,5
+Reddit,Adaptive V1,16,405,True,original_benchmark_summary,7
+Reddit,Adaptive V1,17,406,False,original_benchmark_summary,6
+Reddit,Adaptive V1,18,407,False,original_benchmark_summary,9
+Reddit,Adaptive V1,19,408,False,original_benchmark_summary,9
+Reddit,Adaptive V1,20,409,False,original_benchmark_summary,2
+Reddit,Adaptive V1,21,410,True,original_benchmark_summary,2
+Reddit,Adaptive V1,22,580,True,original_benchmark_summary,4
+Reddit,Adaptive V1,23,581,True,original_benchmark_summary,4
+Reddit,Adaptive V1,24,582,True,original_benchmark_summary,9
+Reddit,Adaptive V1,25,583,True,original_benchmark_summary,16
+Reddit,Adaptive V1,26,584,False,original_benchmark_summary,4
+Reddit,Adaptive V1,27,595,False,original_benchmark_summary,30
+Reddit,Adaptive V1,28,596,True,original_benchmark_summary,4
+Reddit,Adaptive V1,29,597,True,original_benchmark_summary,4
+Reddit,Adaptive V1,30,598,True,original_benchmark_summary,5
+Reddit,Adaptive V1,31,599,False,original_benchmark_summary,5
+Reddit,Adaptive V1,32,600,True,original_benchmark_summary,3
+Reddit,Adaptive V1,33,601,True,original_benchmark_summary,5
+Reddit,Adaptive V1,34,602,True,original_benchmark_summary,3
+Reddit,Adaptive V1,35,603,False,original_benchmark_summary,23
+Reddit,Adaptive V1,36,604,False,original_benchmark_summary,9
+Reddit,Adaptive V1,37,605,True,original_benchmark_summary,1
+Reddit,Adaptive V1,38,606,True,original_benchmark_summary,2
+Reddit,Adaptive V1,39,607,True,original_benchmark_summary,1
+Reddit,Adaptive V1,40,608,False,original_benchmark_summary,22
+Reddit,Adaptive V1,41,609,True,original_benchmark_summary,5
+Reddit,Adaptive V1,42,610,True,original_benchmark_summary,3
+Reddit,Adaptive V1,43,611,False,original_benchmark_summary,4
+Reddit,Adaptive V1,44,612,False,original_benchmark_summary,4
+Reddit,Adaptive V1,45,613,False,original_benchmark_summary,4
+Reddit,Adaptive V1,46,614,False,original_benchmark_summary,4
+Reddit,Adaptive V1,47,615,False,original_benchmark_summary,30
+Reddit,Adaptive V1,48,616,False,original_benchmark_summary,30
+Reddit,Adaptive V1,49,617,False,original_benchmark_summary,7
+Reddit,Adaptive V1,50,618,False,original_benchmark_summary,30
+Reddit,Adaptive V1,51,619,False,original_benchmark_summary,30
+Reddit,Adaptive V1,52,620,True,original_benchmark_summary,7
+Reddit,Adaptive V1,53,621,True,original_benchmark_summary,6
+Reddit,Adaptive V1,54,622,True,original_benchmark_summary,4
+Reddit,Adaptive V1,55,623,False,original_benchmark_summary,8
+Reddit,Adaptive V1,56,624,False,original_benchmark_summary,6
+Reddit,Adaptive V1,57,625,False,original_benchmark_summary,14
+Reddit,Adaptive V1,58,626,False,original_benchmark_summary,4
+Reddit,Adaptive V1,59,627,False,original_benchmark_summary,7
+Reddit,Adaptive V1,60,628,False,original_benchmark_summary,14
+Reddit,Adaptive V1,61,629,True,original_benchmark_summary,6
+Reddit,Adaptive V1,62,630,False,original_benchmark_summary,6
+Reddit,Adaptive V1,63,631,False,original_benchmark_summary,30
+Reddit,Adaptive V1,64,632,True,original_benchmark_summary,12
+Reddit,Adaptive V1,65,633,True,original_benchmark_summary,7
+Reddit,Adaptive V1,66,634,True,original_benchmark_summary,7
+Reddit,Adaptive V1,67,635,False,original_benchmark_summary,16
+Reddit,Adaptive V1,68,636,False,original_benchmark_summary,7
+Reddit,Adaptive V1,69,637,False,original_benchmark_summary,6
+Reddit,Adaptive V1,70,638,False,original_benchmark_summary,6
+Reddit,Adaptive V1,71,639,False,original_benchmark_summary,6
+Reddit,Adaptive V1,72,640,False,original_benchmark_summary,4
+Reddit,Adaptive V1,73,641,True,original_benchmark_summary,4
+Reddit,Adaptive V1,74,642,True,original_benchmark_summary,5
+Reddit,Adaptive V1,75,643,False,original_benchmark_summary,6
+Reddit,Adaptive V1,76,644,False,original_benchmark_summary,9
+Reddit,Adaptive V1,77,645,False,original_benchmark_summary,4
+Reddit,Adaptive V1,78,646,False,original_benchmark_summary,6
+Reddit,Adaptive V1,79,647,False,original_benchmark_summary,5
+Reddit,Adaptive V1,80,648,False,original_benchmark_summary,7
+Reddit,Adaptive V1,81,649,True,original_benchmark_summary,5
+Reddit,Adaptive V1,82,650,True,original_benchmark_summary,1
+Reddit,Adaptive V1,83,651,True,original_benchmark_summary,1
+Reddit,Adaptive V1,84,652,True,original_benchmark_summary,1
+Reddit,Adaptive V1,85,714,True,original_benchmark_summary,7
+Reddit,Adaptive V1,86,715,False,original_benchmark_summary,6
+Reddit,Adaptive V1,87,716,True,original_benchmark_summary,6
+Reddit,Adaptive V1,88,717,True,original_benchmark_summary,7
+Reddit,Adaptive V1,89,718,True,original_benchmark_summary,8
+Reddit,Adaptive V1,90,719,False,original_benchmark_summary,10
+Reddit,Adaptive V1,91,720,False,original_benchmark_summary,16
+Reddit,Adaptive V1,92,721,False,original_benchmark_summary,8
+Reddit,Adaptive V1,93,722,False,original_benchmark_summary,19
+Reddit,Adaptive V1,94,723,False,original_benchmark_summary,30
+Reddit,Adaptive V1,95,724,True,original_benchmark_summary,9
+Reddit,Adaptive V1,96,725,False,original_benchmark_summary,9
+Reddit,Adaptive V1,97,726,True,original_benchmark_summary,19
+Reddit,Adaptive V1,98,727,False,original_benchmark_summary,4
+Reddit,Adaptive V1,99,728,True,original_benchmark_summary,13
+Reddit,Adaptive V1,100,729,True,original_benchmark_summary,10
+Reddit,Adaptive V1,101,730,True,original_benchmark_summary,14
+Reddit,Adaptive V1,102,731,True,original_benchmark_summary,4
+Reddit,Adaptive V1,103,732,True,original_benchmark_summary,4
+Reddit,Adaptive V1,104,733,True,original_benchmark_summary,4
+Reddit,Adaptive V1,105,734,True,original_benchmark_summary,5
+Reddit,Adaptive V1,106,735,False,original_benchmark_summary,9

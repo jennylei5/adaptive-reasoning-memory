@@ -1,0 +1,24 @@
+config_files/
+results/
+results_*/
+*.pyc
+__pycache__/
+logs*/
+memories_reasoningbank/
+*.log
+gt_eval.jsonl
+.venv-wsl/
+.venv-qwen/
+.cache/
+.env
+.env.*
+WebArena/runs/
+WebArena/setup/admin_environment.json
+WebArena/setup/installed-qwen.txt
+experiment_results/
+
+# Local research drafts, presentation files, and working records
+/adaptive_consolidation/
+/presentation/
+/previous_reproduction/
+/process_report/
