@@ -2,8 +2,6 @@
 
 This project extends [ReasoningBank](https://github.com/google-research/reasoning-bank) with adaptive consolidation for web-agent memory. It reproduces the baseline with Qwen models and compares newly extracted strategies with existing advice before deciding which items to add, reuse, merge, or revise.
 
-[Final report](<report_and_figures/Final Report_Adaptive Consolidation.pdf>) · [Results summary](report_and_figures/results_summary.md) · [Task IDs](report_and_figures/task_ids.json) · [Per-task results](report_and_figures/task_metrics_197.csv)
-
 ## Method
 
 ![Adaptive consolidation workflow](report_and_figures/adaptive_consolidation_method.png)
